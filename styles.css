@@ -1,0 +1,523 @@
+.body{
+    display: grid;
+    flex-direction: column;
+    background-color: wheat;
+    font-style: italic;
+    min-height: auto;
+    gap : 40px;
+    
+    grid-template-areas: 
+    "intro"
+    "header"
+    "main"
+    "footer"
+    ;
+
+    grid-template-columns: auto;
+    grid-template-rows: auto auto auto auto;
+
+    
+
+}
+
+.intro{
+    grid-area: intro;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-style: italic;
+    min-height: auto;
+    
+}
+.tagline{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    letter-spacing: 0.1em;
+}
+
+.logo img{
+    mix-blend-mode: display;
+    border : none;
+    border-radius: 50% ;
+}
+
+.header{
+    grid-area: header;
+    display: grid;
+    grid-template-columns: 30% 40% 30%;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    border: 1px solid black;
+    border-radius: 20px;
+    min-height: auto;
+    gap : 30px;
+    position: sticky;
+    top: 0;
+    background-color: wheat;
+}
+
+.nav{
+    /* border: 1px solid black; */
+    min-height: auto;
+    display: flex;
+    align-items: center;
+    gap : 10px;
+    min-width: 80%;
+}
+
+.button{
+    border: 1px solid black;
+    border-radius: 20px;
+    height : 40px;
+    width: 100px;
+
+    background-color: transparent;
+    cursor: pointer;
+    transform: 0.3s ease-in-out;
+}
+
+.button:hover{
+    background-color: black;
+    color: white;
+    font-weight: bold;
+    transform: scale(1.1);
+    box-shadow : 0 4px 8px rgb(91, 91, 91);
+}
+
+.search{
+    display: grid;
+    align-items: center;
+    gap: 10px;
+    /* border: 1px solid black; */
+    min-height: 100%;
+    min-width: auto;
+
+    grid-template-columns: 80% 20%;
+
+}
+
+.search input{
+    border: 1px solid black;
+    border-radius: 20px;
+    padding: 10px;
+    font-size: 16px;
+    background-color: transparent;
+    width: 100%;
+}
+
+.search button{
+    border: 1px solid black;
+    border-radius: 20px;
+    height : 40px;
+    width: 100%;
+    background-color: transparent;
+    cursor: pointer;
+    transform: 0.3s ease-in-out;
+}
+
+.search button:hover{
+    background-color: black;
+    color: white;
+    font-weight: bold;
+    transform: scale(1.1);
+    box-shadow : 0 4px 8px rgb(91, 91, 91);
+}
+
+.contact{
+    /* border: 1px solid black; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contact button{
+    border: 1px solid black;
+    border-radius: 20px;
+    height : 40px;
+    width: 200px;
+    background-color: transparent;
+    cursor: pointer;
+    transform: 0.3s ease-in-out;
+}
+.contact button:hover{
+    background-color: black;
+    color: white;
+    font-weight: bold;
+    transform: scale(1.1);
+    box-shadow : 0 4px 8px rgb(91, 91, 91);
+}
+
+
+main{
+    grid-area : main;
+    display: grid;
+
+    grid-template-areas: 
+    "hero"
+    "row2"
+    "featured-estate"
+    "row4";
+
+    grid-template-rows: 900px auto auto auto;
+    gap: 20px;
+    /* padding: 20px; */
+    min-height: auto;
+}
+
+.hero{
+    grid-area: hero;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    gap: 20px;
+    border-radius: 20px;
+    padding: 20px;
+    min-height: auto;
+
+    background-image: url("https://images.stockcake.com/public/a/d/0/ad0c5185-4173-48e0-8631-3b8e8ac99a48/oceanfront-luxury-home-stockcake.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    font-family: "Cormorant Garamond", serif;
+    font-size: 25px;
+    font-weight: 300;
+}
+
+.body-button{
+    border: 1.5px black solid;
+    border-radius: 20px;
+    font-weight: bold;
+    height : 40px;
+    width: 150px;
+    background-color: transparent;
+    cursor: pointer;
+    transform: 0.5s ease-in-out;
+}
+
+.body-button:hover{
+    background-color: black;
+    color: white;
+    font-weight: bold;
+    transform: scale(1.2);
+    transform: translateY(-3px);
+    box-shadow : 0 4px 8px rgb(91, 91, 91);
+}
+
+
+.row2{
+    grid-area: row2;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    grid-template-areas: "filter featured-properties";
+    grid-template-columns: 30% 70%;
+
+
+}
+.filter{
+    grid-area: filter;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid black;
+    border-radius: 20px;
+    padding: 20px;
+    height: auto;
+    gap : 20px;
+
+    grid-template-areas: 
+    "heading heading"
+    "location location"
+    "price price"
+    "bedroom-bathroom bedroom-bathroom"
+    "type type"
+    "sq-ft sq-ft"
+    "filter filter";
+
+    grid-template-columns: auto auto;
+    grid-template-rows: repeat(6, auto);
+
+    background-color: wheat;
+}
+
+.heading{
+    grid-area: heading;
+    font-size: 35px;
+    font-weight: bold;
+    justify-self: start;
+}
+
+.location{
+    grid-area: location;
+}
+
+.price{
+    grid-area: price;
+    
+}
+
+.input{
+    border : 1px solid black;
+    border-radius: 20px;
+    padding: 10px;
+    font-size: 16px;
+    background-color: transparent;
+    transition: 0.3s ease-in-out;
+
+}
+
+.input:hover{
+    box-shadow : 0 4px 8px rgb(91, 91, 91);
+    color: black;
+}
+
+.bedroom-bathroom{
+    grid-area: bedroom-bathroom;
+}
+
+.type{
+    grid-area: type;
+}
+
+.sq-foot{
+    grid-area: sq-ft;
+}
+
+.filter .button{
+    grid-area: filter;
+}
+
+
+.featured{
+    grid-area: featured-properties;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    border: 1px solid black;
+    border-radius: 20px;
+    padding : 20px;
+
+    grid-template-areas: 
+    "heading"
+    "properties";
+
+    grid-template-columns: auto;
+    grid-template-rows: auto auto;
+
+}
+
+.featured .heading{
+    grid-area: heading;
+    font-size: 35px;}
+
+.properties{
+    grid-area: properties;
+    display: grid;
+    justify-content: start;
+    align-items: center;
+    gap: 20px;
+
+    grid-template-columns: repeat(6, 400px);
+    overflow-x: scroll
+}
+
+.property{
+    border: 1px solid black;
+    border-radius: 20px;
+    padding: 20px;
+    background-color: wheat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    font-size: 24px;
+    transform: 0.5s ease-in-out;
+}
+
+.property:hover{
+    transform: translateY(-5px);
+    box-shadow : 0 4px 8px rgb(91, 91, 91);
+}
+
+
+.property-img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 20px;
+    transition: 0.3s ease-in-out;
+}
+
+.property-img:hover{
+    transform: scale(1.05);
+    box-shadow : 0 4px 8px rgb(91, 91, 91);
+    
+}
+
+.estates{
+    grid-area: featured-estate;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    border: 1px solid black;
+    border-radius: 20px;
+    min-height : auto;
+
+    grid-template-areas: 
+    "heading"
+    "properties";
+
+    grid-template-columns: auto;
+    grid-template-rows: auto auto;
+    padding : 20px;
+}
+
+.estate .heading{
+    grid-area: heading;
+    font-size: 35px;
+}
+
+
+.row4{
+    grid-area: row4;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    /* max-height: 300px; */
+
+    grid-template-areas: "market agent";
+    grid-template-columns: 30% 70%;
+}
+
+.market{
+    display : grid;
+    justify-content: start;
+    align-items: center;
+    grid-area: market;
+    border: 1px solid black;
+    border-radius: 20px;
+    padding: 20px;
+
+    grid-template-areas: 
+    "heading"
+    "insights";
+
+    grid-template-columns: auto;
+    grid-template-rows: auto auto;
+
+}
+
+.market .heading{
+    grid-area: heading;
+    font-size: 35px;
+    max-height: 400px;
+}
+
+.insights{
+    grid-area: insights;
+    display : grid;
+    grid-template-rows: repeat(15, auto);
+    overflow-y: auto;
+    gap : 10px;
+    height: 400px;
+}
+
+.insight{
+    border: 1px solid black;
+    border-radius: 20px;
+    padding: 20px;
+    background-color: wheat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    font-size: 18px;
+    transform: 0.5s ease-in-out;
+}
+
+.insight:hover{
+    transform: translateY(-5px);
+    box-shadow : 0 4px 8px rgb(91, 91, 91);
+}
+
+
+
+.meet-agent{
+    grid-area: agent;
+    border: 1px solid black;
+    border-radius: 20px;
+    padding: 20px;
+
+}
+
+.agents{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;}
+
+.agent{
+    border: 1px solid black;
+    border-radius: 20px;
+    padding : 20px;
+    display: flex;
+    flex-direction: column;
+    transform: 0.5s ease-in-out;
+}
+
+.agent:hover{
+    transform: translateY(-5px);
+    box-shadow : 0 4px 8px rgb(91, 91, 91);
+}
+
+.footer{
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    border: 1px solid black;
+    grid-area: footer;
+    border-radius: 20px;
+
+    grid-template-areas: "col1 col2 col3";
+    padding : 20px;
+    justify-content: center;
+    align-items: center;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+.col1{
+    grid-area: col1;
+}
+
+.col2{
+    grid-area: col2;
+}
+.col3{
+    grid-area: col3;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap : 10px;
+}
+
+#col{
+    display: flex;
+    flex-direction: column;
+    gap : 10px;
+    align-items: center;
+    justify-content: center;
+    height : 100%;
+    border-right: 1px solid black;
+}

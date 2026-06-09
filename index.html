@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lux Estates</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class = "body">
+    
+    <div class="intro">
+        <div class="logo">
+            <img src="ed4e84f2-cf09-4c38-a9c9-74d468e64c2e.jpeg" height = "100px" width = "200px" >
+            <div class="tagline"><p>Luxury Living Starts Here</p></div>
+        </div>
+    </div>
+
+    <header class = "header">
+        <div class="nav">
+            <button class = "button">Properties</button>
+            <button class = "button">Locations</button>
+            <button class = "button">Agents</button>
+            <button class = "button">Market Insights</button>
+        </div>
+
+        <div class="search">
+            <input type="search" placeholder="Search by city, property, or country..." class = "search-bar">
+            <button class = "search-button">Search</button>
+        </div>
+        
+        <div class="contact"">
+            <button class = "button">Contact Us</button>
+        </div>
+
+    </header>
+
+    <main>
+        <div class="hero">
+           <p>Luxury Living Starts Here</p>
+           <p>Discover exclusive properties in the world's most prestigious locations.</p>
+           <p>12,400+ Properties Sold</p>
+           <p>$18.2B Sales Volume</p>
+
+           <button class = "body-button">View Properties</button>
+           <button class = "body-button">Meet Our Agents</button>
+        </div>
+
+
+
+        <div class="row2">
+
+            <div class="filter">
+                <div class="heading"><p>Filters</p></div>
+
+                <div class="location">
+                    <p>Location: 
+                    <div class="search">
+                        <input type="search" placeholder="Search by location" class = "search-bar">
+                        <button class = "search-button">Search</button>
+                    </div>
+
+                </div>
+
+                <div class="price">
+                    <p>Price: <br>
+                        <input type="number" min = "0" placeholder="Min Price" class = "input"> 
+                        <input type="number" max = "100000000" placeholder="Max Price" class = "input">
+                    </p>
+                </div>
+
+                <div class="bedrooms-bathroom">
+                    <p>Bedrooms: <br>
+                        <input type="number" min = "0" placeholder="Min Bedrooms" class = "input"> 
+                        <input type="number" max = "10" placeholder="Max Bedrooms" class = "input">
+                    </p>
+                    <p>Bathrooms: <br>
+                        <input type="number" min = "0" placeholder="Min Bathrooms" class = "input"> 
+                        <input type="number" max = "10" placeholder="Max Bathrooms" class = "input">
+                    </p>
+                </div>
+
+                <div class="type">
+                    <p>Property Type: 
+                        <select class = "input">
+                            <option value="all" class = "input" >All Types</option>
+                            <option value="house" class = "input" >Estate</option>
+                            <option value="apartment" class = "input" >Waterfront</option>
+                            <option value="villa" class = "input" >Villa</option>
+                            <option value="penthouse" class = "input" >Penthouse</option>
+                        </select>
+                    </p>
+                </div>
+
+                <div class="sq-foot">
+                    <p>Square Footage: <br>
+                        <input type="number" min = "0" placeholder="Min Sq Ft" class = "input"> 
+                        <input type="number" max = "100000" placeholder="Max Sq Ft" class = "input">
+                    </p>
+                </div>
+
+                <button class = "button">Apply Filters
+
+                </button>
+               
+            </div>
+         
+
+            <div class="featured">
+                <div class="heading"><p>Featured Properties</p></div>
+
+                <div class="properties">
+
+                    <div class="property">
+                        <img src="https://www.gulfstreamhomes.com/wp-content/uploads/2019/05/675-17th-Ave-S-43-Rear-Aerial-2-_-72dpi.jpg" class = "property-img">
+                        <p>Oceanfront Villa</p>
+                        <p>Malibu, California</p>
+                        <p><strong>$12,500,000</strong></p>
+                        <p>7 Beds</p>
+                        <p>9 Baths</p>
+                        <p>11,200 sqft</p>
+                        <button class = "button">View Details</button>
+                    </div>
+
+                    <div class="property">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWdGREfzBCBWFRrFtDJWXgagMoOhBVOd0cD1UG_pgl3EhCH6wrDaBKlQ0U&s=10" class = "property-img">
+                        <p>Skyline Penthouse</p>
+                        <p>New York City</p>
+                        <p><strong>$18,900,000</strong></p>
+                        <p>5 Beds</p>
+                        <p>6 Baths</p>
+                        <p>8,500 sqft</p>
+                        <button class = "button">View Details</button>
+                    </div>
+
+                    <div class="property">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Sandringham_House_from_the_air_%28wide_crop%29.jpg/500px-Sandringham_House_from_the_air_%28wide_crop%29.jpg" class = "property-img">
+                        <p>Royalty Estate</p>
+                        <p>London, England</p>
+                        <p><strong>$25,000,000</strong></p>
+                        <p>12 Beds</p>
+                        <p>15 Baths</p>
+                        <p>25,000 sqft</p>
+                        <button class = "button">View Details</button>
+                    </div>
+
+                    <div class="property">
+                        <img src="https://cloud.famproperties.com/project/large/palma-residence-105969-170507124629.jpg" class = "property-img">
+                        <p>Palma Residence</p>
+                        <p>Dubai, UAE</p>
+                        <p><strong>$30,000,000</strong></p>
+                        <p>8 Beds</p>
+                        <p>10 Baths</p>
+                        <p>15,000 sqft</p>
+                        <button class = "button">View Details</button>
+                    </div>
+
+                    <div class="property">
+                        <img src="https://static.propsearch.ae/dubai-locations/monaco-mansions_1hVqn_xl.jpg" class = "property-img">
+                        <p>Harbour Mansions</p>
+                        <p>Monaco</p>
+                        <p><strong>$20,000,000</strong></p>
+                        <p>6 Beds</p>
+                        <p>8 Baths</p>
+                        <p>12,000 sqft</p>
+                        <button class = "button">View Details</button>
+                    </div>
+
+                    <div class="property">
+                        <img src="https://d25wybtmjgh8lz.cloudfront.net/sites/default/files/styles/ph_masthead_1900x750/public/property/img-mastheads/23_084_Website%20Rotation_June_%E2%80%9CEXECUTIVE%20HOUSE%20ZEN%E2%80%9D.jpg" class = "property-img">
+                        <p>Zen Retreat</p>
+                        <p>Tokyo, Japan</p>
+                        <p><strong>$15,000,000</strong></p>
+                        <p>4 Beds</p>
+                        <p>5 Baths</p>
+                        <p>10,000 sqft</p>
+                        <button class = "button">View Details</button>
+                    </div>
+                </div>
+            </div>
+        </div>  
+
+        <div class="estates">
+            <div class="heading"><p>Featured Estates</p></div>
+
+            <div class="properties">
+                <div class="property">
+                    <img src="https://www.mallorcacollection.com/images/rooms/14/luxury-holiday-villa-mallorca-collection-palma-bay-sapphire-coast-villa-260416-02.jpg?width=1920,quality=75,format=webp" class = "property-img">
+                    <p>The Sapphire Coast Villa</p>
+                    <p>Malibu, California</p>
+                    <p>Oceanfront</p>
+                    <p>$12,500,000</p>
+                    <p>7 Beds <br>
+                    9 Baths <br>
+                    11,200 sqft</p>
+                    <p>Private Beach Access <br>
+                    Infinity Pool <br>
+                    Helipad</p>
+                    <button class = "button">View Details</button>
+                </div>
+
+                <div class="property">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoiWbZNWSCZYqL6oaUaX9GpHhIWeUTC8OOl0aFjYbcxFVwhrkqpL9P7Eo&s=10" class = "property-img">
+                    <p>Manhattan Crown</p>
+                    <p>New York, NY</p>
+                    <p>City View</p>
+                    <p>$2,500,000</p>
+                    <p>2 Beds <br>
+                    2 Baths <br>
+                    1,200 sqft</p>
+                    <p>High Ceilings <br>
+                    Hardwood Floors <br>
+                    City Skyline</p>
+                    <button class = "button">View Details</button>
+                </div>
+
+                <div class="property">
+                    <img src="https://staybook.in/_next/image?url=https%3A%2F%2Fcdn-imgix.headout.com%2Fmedia%2Fimages%2F931f465be1baa3bcd9015f02f11e7955-Kensington008.jpg%3Fw%3D1120%26h%3D630%26crop%3Dfaces%26auto%3Dcompress%252Cformat%26fit%3Dmin&w=1080&q=75" class = "property-img">
+                    <p>Royal Gardens Estate</p>
+                    <p>London, UK</p>
+                    <p>Historic</p>
+                    <p>$5,000,000</p>
+                    <p>5 Beds <br>
+                    6 Baths <br>
+                    8,000 sqft</p>
+                    <p>Original Fireplaces <br>
+                    Grand Staircase <br>
+                    Private Garden</p>
+                    <button class = "button">View Details</button>
+                </div>
+
+                <div class="property">
+                    <img src="https://assets.kerzner.com/api/public/content/85486ace888a4ef28d5e7ecfdac5ee51?v=b3b202e2&t=w576" class="property-img">
+                    <p>Dubai Marina Mansion</p>
+                    <p>Dubai, UAE</p>
+                    <p>Waterfront</p>
+                    <p>$8,000,000</p>
+                    <p>6 Beds <br>
+                    8 Baths <br>
+                    10,000 sqft</p>
+                    <p>Private Dock <br>
+                    Rooftop Terrace <br>
+                    Infinity Pool</p>
+                    <button class = "button">View Details</button>
+                </div>
+
+                <div class="property">
+                    <img src="https://cdn.nightfallgroup.com/2025/05/unnamed-2025-05-16T094610.557.png" class="property-img">
+                    <p>Mountain View Retreat</p>
+                    <p>Aspen, Colorado</p>
+                    <p>Mountain View</p>
+                    <p>$3,500,000</p>
+                    <p>4 Beds <br>
+                    4 Baths <br>
+                    4,000 sqft</p>
+                    <p>Fireplace <br>
+                    Hot Tub <br>
+                    Ski-in/Ski-out</p>
+                    <button class = "button">View Details</button>
+                </div>
+            </div>
+        </div>
+        <div class="row4">
+
+            <div class="market">
+                <div class="heading"><p>Market Insights</p></div>
+                    <div class="insights">
+
+                        <div class="insight">
+                            <p>Luxury Home Sales Rise 18% Across Global Markets </p>
+                            <p>Published: <br>
+                            2 hours ago</p>
+                        </div>
+
+                        <div class="insight">
+                            <p>Luxury residential sales increased by 18% during the first quarter of 2026, driven by demand in North America, the Middle East, and Asia-Pacific markets.</p>
+                            <p>Published: <br>
+                            2 Hours Ago</p>
+                        </div>
+
+                        <div class="insight">
+                            <p>Prime waterfront developments in Dubai continue attracting international investors, pushing transaction volumes to historic levels. </p>
+                            <p>Published: <br>
+                            2 Hours Ago</p>
+                        </div>
+
+                        <div class="insight">
+                            <p>Luxury residences overlooking Monaco's harbor have reached an average price of $6,500 per square foot, setting a new market record. </p>
+                            <p>Published: <br>
+                            2 Hours Ago</p>
+                        </div>
+
+                        <div class="insight">
+                            <p>Available luxury beachfront properties in Malibu have fallen by 22% compared to last year due to strong buyer demand.</p>
+                            <p>Published: <br>
+                            2 Hours Ago</p>
+                        </div>
+
+                        <button class = "button">View More</button>
+                    </div>
+            </div>
+
+            <div class="meet-agent">
+                <div class="heading"><p>Meet Our Agents</p></div>
+
+                <div class="agents">
+
+                    <div class="agent">
+                        <p><strong>Sophia Bennett</strong></p>
+                        <p>Senior Real Estate Agent</p>
+                        <p>With over 15 years of experience in luxury real estate, Sophia has a proven track record of successfully closing high-end transactions and providing exceptional service to her clients.</p>
+                        <button class = "button">Contact</button>
+                    </div>
+
+                    <div class="agent">
+                        <p><strong>Michael Johnson</strong></p>
+                        <p>Real Estate Broker</p>
+                        <p>Michael brings a wealth of knowledge and experience to the table, helping clients navigate the complexities of the luxury real estate market with confidence and ease.</p>
+                        <button class = "button">Contact</button>
+                    </div>
+
+                    <div class="agent">
+                        <p><strong>Emily Davis</strong></p>
+                        <p>Real Estate Specialist</p>
+                        <p>Emily is a dedicated real estate professional with a passion for helping clients find their dream homes in the luxury market.</p>
+                        <button class = "button">Contact</button>
+                    </div>
+                    <div class="agent">
+                        <p><strong>David Lee</strong></p>
+                        <p>Real Estate Consultant</p>
+                        <p>David is a trusted advisor in the luxury real estate industry, providing expert guidance and personalized service to clients seeking exclusive properties.</p>
+                        <button class = "button">Contact</button>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+    </main>
+
+    <footer class = "footer">
+        <div class="col1" id = "col">
+            <button class = "button">About Lux</button>
+            <p>Luxury real estate specialists serving elite clients worldwide.</p>
+        </div>
+
+        <div class="col2" id = "col">
+            <button class = "button">Properties</button>
+            <button class = "button">Locations</button>
+            <button class = "button">Market Reports</button>
+            <button class = "button">Agents</button>
+        </div>
+
+        <div class="col3" >
+            <button class = "button">Instagram</button>
+            <button class = "button">Facebook</button>
+            <button class = "button">LinkedIn</button>
+            <button class = "button">YouTube</button>
+        </div>
+
+
+    </footer>
+
+    
+</body>
+
+</html>
